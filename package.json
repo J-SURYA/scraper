@@ -1,0 +1,22 @@
+{
+  "name": "web-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unified web scraper supporting Chrome (Playwright) and Obscura browser engines",
+  "main": "main.js",
+  "bin": {
+    "web-scraper": "./main.js"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "single": "node main.js single",
+    "csv": "node main.js csv"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "jsdom": "^23.0.0",
+    "playwright-core": "^1.59.0",
+    "pretty": "^2.0.0",
+    "pidusage": "^3.0.0"
+  }
+}
